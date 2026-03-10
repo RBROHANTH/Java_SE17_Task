@@ -1,0 +1,16 @@
+Mar 07, 2026 10:17:07 AM Logging.main configureFileLogging
+INFO: This message will also be written to application.log
+Mar 07, 2026 10:17:07 AM Logging.main configureFileLogging
+WARNING: File logging is now configured!
+Mar 07, 2026 10:17:07 AM Logging.main demonstrateExceptionLogging
+SEVERE: Mathematical error occurred
+java.lang.ArithmeticException: / by zero
+	at Logging.main.demonstrateExceptionLogging(main.java:139)
+	at Logging.main.main(main.java:26)
+
+Mar 07, 2026 10:17:07 AM Logging.main demonstrateExceptionLogging
+SEVERE: Division by zero error: / by zero
+Mar 07, 2026 10:17:07 AM main demonstrateExceptionLogging
+FINER: ENTRY
+Mar 07, 2026 10:17:07 AM main demonstrateExceptionLogging
+FINER: RETURN

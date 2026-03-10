@@ -1,0 +1,5 @@
+1 : i don't know how to create a record folder in java are import it or how it works either have to learn it from somewhere else.
+2 : trainer is trying to pass a obj through a method as a parameter.
+Factory - Problem 2 :parameter - Based Factory 
+create shape objects Based  on:
+Input -> "Cricle","squre"

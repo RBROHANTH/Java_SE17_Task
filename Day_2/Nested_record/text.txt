@@ -1,0 +1,10 @@
+Record - Problem 4: Nested Record Modeling 
+design Ordering containing:
+orderld
+custoer(record)
+Address(record)
+Ensure Full immutablity across nested structure
+
+Sealed - 5
+progressive problems
+sealed 
